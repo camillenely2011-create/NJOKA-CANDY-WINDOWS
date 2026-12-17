@@ -1,0 +1,64 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+release/
+out/
+*.exe
+*.msi
+
+
+# Sauvegardes et fichiers temporaires
+*.bak
+*.bak_*
+*.backup*
+backups/
+sauvegardes/
+android/res-backups/
+
+# Artefacts Android
+android/.gradle/
+android/app/build/
+android/build/
+*.apk
+*.aab
+
+# Artefacts Windows
+release/
+out/
+*.exe
+*.msi
+
+# Secrets locaux
+.env
+.env.*
+!.env.example
+
+# Fichiers générés par Capacitor
+android/app/src/main/assets/public/
+android/capacitor-cordova-android-plugins/build/
+
+# Fichiers temporaires locaux
+*.pyc
+__pycache__/

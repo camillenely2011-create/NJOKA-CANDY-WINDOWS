@@ -1,0 +1,8 @@
+{
+  "appId": "com.mbida.njokacandy",
+  "appName": "NJOKA CANDY",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#6d28d9"
+  }
+}
