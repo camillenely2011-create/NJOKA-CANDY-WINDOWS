@@ -28,6 +28,16 @@ jobs:
       - name: Construire NJOKA CANDY
         run: npm run dist:win
 
+      - name: Construire le package Microsoft Store
+        run: npm run dist:store
+
+      - name: Publier le package AppX
+        uses: actions/upload-artifact@v4
+        with:
+          name: NJOKA-CANDY-Microsoft-Store-1.0.0
+          path: release/*.appx
+          if-no-files-found: error
+
       - name: Publier l'installateur
         uses: actions/upload-artifact@v4
         with:

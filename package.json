@@ -9,7 +9,8 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "electron": "electron .",
-    "dist:win": "npm run build && electron-builder --win nsis --publish never"
+    "dist:win": "npm run build && electron-builder --win nsis --publish never",
+    "dist:store": "npm run build && electron-builder --win appx --publish never"
   },
   "dependencies": {
     "@capacitor/android": "^8.6.3",
@@ -57,6 +58,18 @@
       "shortcutName": "NJOKA CANDY",
       "runAfterFinish": true
     },
-    "artifactName": "NJOKA-CANDY-Setup-${version}.${ext}"
+    "artifactName": "NJOKA-CANDY-Setup-${version}.${ext}",
+    "appx": {
+      "applicationId": "NJOKACANDY",
+      "identityName": "MbidaMbidaCamille.NJOKACANDY",
+      "publisher": "CN=75FF66FB-1084-4E43-8A73-BE7C1A9CC9BB",
+      "publisherDisplayName": "Mbida Mbida Camille",
+      "displayName": "NJOKA CANDY",
+      "backgroundColor": "#6d28d2",
+      "languages": [
+        "fr-FR",
+        "en-US"
+      ]
+    }
   }
 }
