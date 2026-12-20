@@ -31,11 +31,13 @@ jobs:
       - name: Construire le package Microsoft Store
         run: npm run dist:store
 
-      - name: Publier le package AppX
+      - name: Publier les packages MSIX Microsoft Store
         uses: actions/upload-artifact@v4
         with:
-          name: NJOKA-CANDY-Microsoft-Store-1.0.0
-          path: release/*.appx
+          name: NJOKA-CANDY-MSIX-Windows-10-x64
+          path: |
+            release/*.msix
+            release/*.msixupload
           if-no-files-found: error
 
       - name: Publier l'installateur
